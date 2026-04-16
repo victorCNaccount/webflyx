@@ -1,0 +1,1 @@
+Rebase does not create a commit, while merge does

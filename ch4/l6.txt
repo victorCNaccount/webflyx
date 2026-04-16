@@ -1,0 +1,15 @@
+Suppose you set user.name='Prime' at the system level, user.name='Lane' at the global level, and user.name='TJ' at the local level. When running Git in that repository, which value will Git actually use?
+
+Answer:
+
+Git will use the local value TJ, 
+
+Local is the highest priority
+
+Global is the medium priority 
+
+System is the lowest priority
+
+Git always picks the most specific (closest) level, which is TJ:
+
+Local overrides Global, Global overrides System, therefore Git will use TJ. 

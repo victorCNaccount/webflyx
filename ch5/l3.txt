@@ -1,0 +1,12 @@
+Which commits are part of lanes_branch?
+
+
+       G - H    lanes_branch
+      /
+A - B - C - D   main
+  \
+   E - F        primes_branch
+
+Answer:
+
+In this case, all commits that are part of lane branch are A, B, G, and H

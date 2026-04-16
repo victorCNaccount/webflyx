@@ -1,0 +1,17 @@
+Which is stored in the user's $HOME directory? (Remember that $HOME = ~/)
+
+worktree
+system
+local
+global
+
+System → /etc/gitconfig
+Global → ~/.gitconfig (inside your $HOME) 
+Local → .git/config (inside a specific repository)
+Worktree → .git/config.worktree (repo-specific)
+
+Answer:
+
+Global is stored in the HOME directory 
+
+due to the map above explaining some different paths where they are located. 

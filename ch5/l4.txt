@@ -1,0 +1,5 @@
+Which commits are part of main?
+
+A - B - C - D
+
+THese are part of main
